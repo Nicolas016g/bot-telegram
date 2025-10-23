@@ -1,0 +1,27 @@
+{
+  "name": "pokezap-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node src/bot.ts",
+    "build": "tsc",
+    "start": "node dist/bot.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.3",
+    "node-telegram-bot-api": "^0.66.0",
+    "openai": "^6.5.0"
+  },
+  "devDependencies": {
+    "@types/dotenv": "^6.1.1",
+    "@types/node": "^24.9.0",
+    "@types/node-telegram-bot-api": "^0.64.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
